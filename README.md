@@ -214,11 +214,11 @@ The portfolio uses a blue-cyan accent palette. To change it, search and replace 
 **Ahammed Anas Nihal**  
 Aspiring AI Engineer & Full Stack Developer 
 
-[![GitHub](https://img.shields.io/badge/GitHub-ahmmedanasnihal-181717?logo=github)](https://github.com/ahmmedanasnihal)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-ahmmedanasnihal-0A66C2?logo=linkedin)](https://linkedin.com/in/ahmmedanasnihal)
-[![Instagram](https://img.shields.io/badge/Instagram-ahmmedanasnihal-E4405F?logo=instagram)](https://instagram.com/ahmmedanasnihal)
+[![GitHub](https://img.shields.io/badge/GitHub-ahmmedanasnihal-181717?logo=github)](https://github.com/AnasNihal)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-ahmmedanasnihal-0A66C2?logo=linkedin)](https://linkedin.com/in/anas-nihal)
+[![Instagram](https://img.shields.io/badge/Instagram-ahmmedanasnihal-E4405F?logo=instagram)](https://instagram.com/codelikeanss._)
 
-📧 ahammedanasnihal@gmail.com
+📧 codelikedaff@gmail.com
 
 ---
 
